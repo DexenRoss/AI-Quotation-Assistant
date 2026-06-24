@@ -1,0 +1,28 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.clasp.json
+appsscript.local.json
+credentials.json
+token.json
+service-account.json
+client_secret*.json
+
+# Google Apps Script / clasp
+node_modules/
+.claspignore
+
+# Logs and exports
+*.log
+logs/
+exports/
+backups/
+data/private/
+data/real/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+servicio,aliases,tipo_solicitud,plataforma,categoria,notas,datos_minimos,costo_unam,costo_unitario_antes_iva,iva,total_con_iva,requiere_revision,activo
+RNAseq 2x75,rnaseq; transcriptomica,cotizacion,Illumina,secuenciacion,Ejemplo ficticio para documentación,numero_muestras; material,800,1000,160,1160,FALSE,TRUE
+Shotgun metagenomico,shotgun; metagenomica,cotizacion,Illumina,secuenciacion,Ejemplo ficticio para documentación,numero_muestras; material,900,1200,192,1392,FALSE,TRUE
+Servicio no estandar,servicio especial,cotizacion,N/A,revision,Ejemplo que requiere revisión humana,descripcion del servicio,,, , ,TRUE,TRUE
